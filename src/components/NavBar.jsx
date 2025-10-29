@@ -2,10 +2,9 @@ import React, { useState, useEffect } from "react";
 
 const NavBar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
 
-  const navItems = [
+  const navItems = React.useMemo(() => [
     { name: "Home", link: "/" },
     { name: "About", link: "/#about" },
     { name: "Fleet", link: "/#fleet" },
@@ -13,12 +12,10 @@ const NavBar = () => {
     { name: "Testimonials", link: "/#testimonial" },
     { name: "FAQ", link: "/#faq" },
     { name: "Contact", link: "/#contact" },
-  ];
+  ], []);
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(true);
-
       const sections = navItems.map((item) => item.link.substring(1));
       let currentSection = "home";
 
@@ -35,27 +32,25 @@ const NavBar = () => {
       setActiveSection(currentSection);
     };
 
-    setScrolled(true);
-
     window.addEventListener("scroll", handleScroll);
 
     return () => {
       window.removeEventListener("scroll", handleScroll);
     };
-  }, []);
+  }, [navItems]);
 
   return (
     <nav className="bg-white shadow-lg border-b border-gray-200 py-4 px-6 md:px-10 w-full fixed top-0 z-50 transition-all duration-300">
       <div className="container mx-auto flex justify-between items-center">
         <div className="flex items-center">
-          <a href="/" className="flex items-center">
+          <a href="/" className="flex items-center group">
             <img
               src="/logo.jpeg"
-              alt="Luxora Limos"
-              className="h-12 w-auto mr-2 rounded-md shadow-sm"
+              alt="Buheri Car Hire"
+              className="h-12 w-auto mr-2 rounded-md shadow-sm object-cover transition-transform duration-200 ease-out transform group-hover:scale-105 cursor-pointer"
             />
             <span className={`text-xl font-bold text-[#1c2331] tracking-wider`}>
-              LUXORA <span className="text-[#c8a97e]">LIMOS</span>
+              BUHERI <span className="text-[#c8a97e]">CAR HIRE</span>
             </span>
           </a>
         </div>
@@ -135,7 +130,7 @@ const NavBar = () => {
       {isMenuOpen && (
         <div className="md:hidden fixed top-[72px] left-0 right-0 bottom-0 z-40 bg-white shadow-xl overflow-y-auto">
           <div className="flex flex-col px-6 py-4 h-full">
-            {navItems.map((item, index) => {
+            {navItems.map((item) => {
               const isActive = activeSection === item.link.substring(1);
 
               return (
@@ -167,7 +162,7 @@ const NavBar = () => {
               Book Now
             </a>{" "}
             <div className="mt-auto py-6 text-center text-sm text-gray-500">
-              <p>© {new Date().getFullYear()} Luxora Limos</p>
+              <p>© {new Date().getFullYear()} Buheri Car Hire</p>
               <p className="mt-1">Premium Transportation Services</p>
             </div>
           </div>

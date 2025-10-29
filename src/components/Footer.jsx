@@ -25,14 +25,14 @@ const Footer = () => {
       <div style="font-family: Arial, sans-serif; line-height: 1.6;">
         <h2 style="color: #1c2331; border-bottom: 2px solid #c8a97e; padding-bottom: 10px;">New Newsletter Subscription</h2>
         <p><strong>Email:</strong> ${email}</p>
-        <p style="font-size: 12px; color: #666; margin-top: 30px;">This email was added to the newsletter subscription list from the Luxor Limos website footer.</p>
+        <p style="font-size: 12px; color: #666; margin-top: 30px;">This email was added to the newsletter subscription list from the Buheri Car Hire website footer.</p>
       </div>
     `;
 
     const templateParams = {
-      to_email: "info@luxoralimos.com",
-      to_name: "Luxor Limos Admin",
-      from_name: "Luxor Limos Website",
+  to_email: "whitwaithera@gmail.com",
+  to_name: "Buheri Car Hire Admin",
+  from_name: "Buheri Car Hire Website",
       from_email: email,
       subject: "New Newsletter Subscription",
       message_html: htmlContent,
@@ -81,13 +81,13 @@ const Footer = () => {
             <div className="flex items-center mb-4">
               <img
                 src="/logo.jpeg"
-                alt="Luxora Limos"
-                className="h-14 w-auto rounded-md shadow-md border border-[var(--color-primary)]/20 mr-3"
+                alt="Buheri Car Hire"
+                className="h-14 w-auto rounded-md shadow-md border border-[var(--color-primary)]/20 mr-3 object-cover transition-transform duration-200 ease-out transform hover:scale-105 cursor-pointer"
               />
               <div>
                 <h2 className="text-3xl font-bold font-serif tracking-wider">
-                  <span className="text-[var(--color-primary)]">LUXORA</span>{" "}
-                  LIMOS
+                  <span className="text-[var(--color-primary)]">BUHERI</span>{" "}
+                  CAR HIRE
                 </h2>
                 <span className="text-sm text-[var(--color-primary)]">
                   Premium Transportation
@@ -100,8 +100,9 @@ const Footer = () => {
             </p>
             <div className="flex space-x-4">
               <a
-                href="https://www.facebook.com/share/1FKZuDLxca/"
+                href="https://www.facebook.com/whitney.sherrah"
                 target="_blank"
+                rel="noreferrer"
                 className="w-10 h-10 rounded-full bg-[var(--color-primary-dark)] hover:bg-[var(--color-primary)] flex items-center justify-center transition-all duration-300"
                 aria-label="Facebook"
               >
@@ -127,7 +128,7 @@ const Footer = () => {
                 </svg>
               </a> */}
               <a
-                href="https://www.instagram.com/luxoralimos"
+                href="https://www.instagram.com/spicy.neya"
                 target="_blank"
                 className="w-10 h-10 rounded-full bg-[var(--color-primary-dark)] hover:bg-[var(--color-primary)] flex items-center justify-center transition-all duration-300"
                 aria-label="Instagram"
@@ -294,7 +295,7 @@ const Footer = () => {
                   />
                 </svg>
                 <span className="text-gray-300">
-                  1942 Broadway Ste 314C # 76189
+                  Muchatha, Banana Road, Nairobi, Kenya
                 </span>
               </li>
               <li className="flex items-center">
@@ -312,7 +313,7 @@ const Footer = () => {
                     d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
                   />
                 </svg>
-                <span className="text-gray-300">(917) 924-6101</span>
+                <span className="text-gray-300">+254796101528</span>
               </li>
               <li className="flex items-center">
                 <svg
@@ -329,7 +330,7 @@ const Footer = () => {
                     d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
                   />
                 </svg>
-                <span className="text-gray-300">info@luxoralimos.com</span>
+                <span className="text-gray-300">whitwaithera@gmail.com</span>
               </li>
               <li className="flex items-center">
                 <svg
@@ -429,7 +430,7 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-400 mb-4 md:mb-0">
               © {new Date().getFullYear()}{" "}
-              <span className="text-[var(--color-primary)]">Luxora Limos</span>.
+              <span className="text-[var(--color-primary)]">Buheri Car Hire</span>.
               All rights reserved.
             </p>
             <div className="flex space-x-4">

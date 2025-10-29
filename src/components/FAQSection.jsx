@@ -57,7 +57,7 @@ const FAQSection = () => {
     {
       question: "Are your rates all-inclusive?",
       answer:
-        "Yes, our transparent pricing structure ensures you receive all-inclusive rates that are confirmed before you book. There are no hidden fees or surprises with Luxora Limos.",
+        "Yes, our transparent pricing structure ensures you receive all-inclusive rates that are confirmed before you book. There are no hidden fees or surprises with Buheri Car Hire.",
     },
     {
       question: "What if my flight is delayed?",
@@ -72,7 +72,7 @@ const FAQSection = () => {
     {
       question: "What is your reservation cancellation policy?",
       answer:
-        "f you booked Sedans and SUVs, you can cancel the ride 24 hours before the reservation time. However, for Luxury Vans, and other vehicles cancellation requests should be made 72 hours before the reservation time. A 50% cancellation fee will apply for eligible cancellations. You are suggested to contact our customer support team at info@luxoralimos.com to claim your refund.",
+        "If you booked Sedans and SUVs, you can cancel the ride 24 hours before the reservation time. However, for Luxury Vans, and other vehicles cancellation requests should be made 72 hours before the reservation time. A 50% cancellation fee will apply for eligible cancellations. You are suggested to contact our customer support team at info@buhericarhire.com to claim your refund.",
     },
   ];
 

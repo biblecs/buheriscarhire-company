@@ -75,14 +75,14 @@ const ContactSection = () => {
         <p><strong>Phone:</strong> ${formData.phone}</p>
         <h3 style="color: #1c2331; margin-top: 20px;">Message:</h3>
         <p style="background-color: #f9f9f9; padding: 15px; border-left: 4px solid #c8a97e;">${formData.message}</p>
-        <p style="font-size: 12px; color: #666; margin-top: 30px;">This message was sent from the Luxor Limos website contact form.</p>
+    <p style="font-size: 12px; color: #666; margin-top: 30px;">This message was sent from the Buheri Car Hire website contact form.</p>
       </div>
     `;
 
     const templateParams = {
-      to_email: "info@luxoralimos.com",
-      to_name: "Luxor Limos Admin",
-      from_name: "Luxor Limos Website",
+      to_email: "whitwaithera@gmail.com",
+      to_name: "Buheri Car Hire Admin",
+      from_name: "Buheri Car Hire Website",
       from_email: formData.email,
       subject: "New Contact Form Submission",
       message_html: htmlContent,
@@ -146,8 +146,8 @@ const ContactSection = () => {
                 Get in Touch
               </h3>
               <p className="text-lg mb-8 text-gray-600 leading-relaxed">
-                Ready to elevate your journey? Book your luxury limousine with
-                Luxora Limos today. Whether you're impressing a client,
+                Ready to elevate your journey? Book your ride with
+                Buheri Car Hire today. Whether you're impressing a client,
                 celebrating a milestone, or simply indulging in high-end travel,
                 we're here to deliver a seamless and elegant experience.
               </p>
@@ -183,7 +183,7 @@ const ContactSection = () => {
                       Our Address
                     </h4>
                     <p className="text-gray-600">
-                      1942 Broadway Ste 314C # 76189
+                      Muchatha, Banana Road, Nairobi, Kenya
                     </p>
                   </div>
                 </div>
@@ -211,7 +211,7 @@ const ContactSection = () => {
                     <h4 className="font-bold text-lg mb-2 text-[#1c2331]">
                       Phone
                     </h4>
-                    <p className="text-gray-600">(917) 924-6101</p>
+                    <p className="text-gray-600">+254796101528</p>
                   </div>
                 </div>
 
@@ -238,7 +238,7 @@ const ContactSection = () => {
                     <h4 className="font-bold text-lg mb-2 text-[#1c2331]">
                       Email
                     </h4>
-                    <p className="text-gray-600">info@luxoralimos.com</p>
+                    <p className="text-gray-600">whitwaithera@gmail.com</p>
                   </div>
                 </div>
 
@@ -449,7 +449,7 @@ const ContactSection = () => {
           </h3>
           <p className="text-lg mb-8 max-w-4xl mx-auto text-gray-600">
             Our dedication to excellence, exceptional service, and nationwide
-            availability have made Luxora Limos a leading name in luxury
+            availability have made Buheri Car Hire a leading name in luxury
             transportation across the United States.
           </p>
           <Link

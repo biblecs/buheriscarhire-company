@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 const HeroSection = () => {
   const [isVisible, setIsVisible] = useState(false);
 
-  const heroImage = "./hero-bg.webp";
+  const heroImage = "/hero-bg.jpg";
 
   useEffect(() => {
     setIsVisible(true);
@@ -84,8 +84,9 @@ const HeroSection = () => {
 
       <div className="hidden md:flex absolute left-10 bottom-10 z-20 space-x-4">
         <a
-          href="https://www.facebook.com/share/1FKZuDLxca/"
+          href="https://www.facebook.com/SheeWhitney"
           target="_blank"
+          rel="noreferrer"
           className="text-white hover:text-[#c8a97e] transition-colors"
         >
           <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
@@ -93,8 +94,9 @@ const HeroSection = () => {
           </svg>
         </a>
         <a
-          href="https://www.instagram.com/luxoralimos"
+          href="https://www.instagram.com/spicy.neya"
           target="_blank"
+          rel="noreferrer"
           className="text-white hover:text-[#c8a97e] transition-colors"
         >
           <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">

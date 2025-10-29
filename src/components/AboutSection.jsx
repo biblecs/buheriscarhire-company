@@ -7,37 +7,34 @@ const AboutSection = () => (
         <div className="grid md:grid-cols-3 gap-8 p-8 md:p-12">
           <div className="md:col-span-2">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 leading-tight">
-              <span className="text-[#c8a97e]">Worldwide</span> Luxury
+              <span className="text-[#c8a97e]">Nairobi</span> Luxury
               Transportation Services
             </h2>
             <div className="w-24 h-1 bg-[#c8a97e] mb-6"></div>
             <p className="text-lg md:text-xl text-gray-200 mb-6 leading-relaxed">
-              Luxora Limo offers premium limousine services worldwide, ensuring
-              luxury and comfort wherever you travel. Experience first-class
-              rides for events, business, and more — anytime, anywhere.
+              Buheri Car Hire offers premium limousine services across Nairobi
+              and Kenya, ensuring luxury and comfort for every journey. Experience
+              first-class rides for events, business, and more within the city
+              and surrounding counties.
             </p>
             <div className="flex flex-wrap gap-4 mb-8">
               <div className="bg-[#c8a97e]/10 px-4 py-2 rounded-full border border-[#c8a97e]/30">
-                <span className="text-[#c8a97e] font-medium">
-                  North America
-                </span>
+                <span className="text-[#c8a97e] font-medium">Westlands</span>
               </div>
               <div className="bg-[#c8a97e]/10 px-4 py-2 rounded-full border border-[#c8a97e]/30">
-                <span className="text-[#c8a97e] font-medium">
-                  South America
-                </span>
+                <span className="text-[#c8a97e] font-medium">Karen</span>
               </div>
               <div className="bg-[#c8a97e]/10 px-4 py-2 rounded-full border border-[#c8a97e]/30">
-                <span className="text-[#c8a97e] font-medium">Europe</span>
+                <span className="text-[#c8a97e] font-medium">Kilimani</span>
               </div>
               <div className="bg-[#c8a97e]/10 px-4 py-2 rounded-full border border-[#c8a97e]/30">
-                <span className="text-[#c8a97e] font-medium">Asia</span>
+                <span className="text-[#c8a97e] font-medium">Lang'ata</span>
               </div>
               <div className="bg-[#c8a97e]/10 px-4 py-2 rounded-full border border-[#c8a97e]/30">
-                <span className="text-[#c8a97e] font-medium">Middle East</span>
+                <span className="text-[#c8a97e] font-medium">CBD</span>
               </div>
               <div className="bg-[#c8a97e]/10 px-4 py-2 rounded-full border border-[#c8a97e]/30">
-                <span className="text-[#c8a97e] font-medium">Australia</span>
+                <span className="text-[#c8a97e] font-medium">Eastlands</span>
               </div>
             </div>
           </div>
@@ -71,52 +68,35 @@ const AboutSection = () => (
 
               <div className="text-center mb-4">
                 <h3 className="text-lg font-bold text-[#1c2331] mb-1">
-                  <span className="text-[#c8a97e]">Tristate Area</span>
+                  <span className="text-[#c8a97e]">Nairobi Metro</span>
                 </h3>
                 <p className="text-sm font-medium text-gray-600">
                   Luxury Transportation Services
                 </p>
               </div>
               <p className="text-sm text-gray-700 mb-6 leading-relaxed text-center">
-                Premium luxury transportation services covering the tristate
-                area and beyond.
+                Premium luxury transportation services covering Nairobi Metro
+                and the surrounding counties.
               </p>
 
               <div className="flex flex-wrap gap-2 justify-center">
                 <div className="bg-[#c8a97e]/20 px-3 py-1.5 rounded-full border border-[#c8a97e]/40">
-                  <span className="text-[#1c2331] font-medium text-xs">
-                    Bronx
-                  </span>
+                  <span className="text-[#1c2331] font-medium text-xs">Westlands</span>
                 </div>
                 <div className="bg-[#c8a97e]/20 px-3 py-1.5 rounded-full border border-[#c8a97e]/40">
-                  <span className="text-[#1c2331] font-medium text-xs">
-                    Manhattan
-                  </span>
+                  <span className="text-[#1c2331] font-medium text-xs">Karen</span>
                 </div>
                 <div className="bg-[#c8a97e]/20 px-3 py-1.5 rounded-full border border-[#c8a97e]/40">
-                  <span className="text-[#1c2331] font-medium text-xs">
-                    Brooklyn
-                  </span>
+                  <span className="text-[#1c2331] font-medium text-xs">Kilimani</span>
                 </div>
                 <div className="bg-[#c8a97e]/20 px-3 py-1.5 rounded-full border border-[#c8a97e]/40">
-                  <span className="text-[#1c2331] font-medium text-xs">
-                    Queens
-                  </span>
+                  <span className="text-[#1c2331] font-medium text-xs">Lang'ata</span>
                 </div>
                 <div className="bg-[#c8a97e]/20 px-3 py-1.5 rounded-full border border-[#c8a97e]/40">
-                  <span className="text-[#1c2331] font-medium text-xs">
-                    Staten Island
-                  </span>
+                  <span className="text-[#1c2331] font-medium text-xs">CBD</span>
                 </div>
                 <div className="bg-[#c8a97e]/20 px-3 py-1.5 rounded-full border border-[#c8a97e]/40">
-                  <span className="text-[#1c2331] font-medium text-xs">
-                    New Jersey
-                  </span>
-                </div>
-                <div className="bg-[#c8a97e]/20 px-3 py-1.5 rounded-full border border-[#c8a97e]/40">
-                  <span className="text-[#1c2331] font-medium text-xs">
-                    Connecticut
-                  </span>
+                  <span className="text-[#1c2331] font-medium text-xs">Runda</span>
                 </div>
               </div>
             </div>
@@ -124,17 +104,17 @@ const AboutSection = () => (
         </div>
       </div>
 
-      <div className="text-center mb-16">
+  <div className="text-center mb-16">
         <div className="inline-block mb-2 bg-[#c8a97e]/10 px-1 py-1 text-xs text-[#c8a97e] uppercase tracking-wider font-semibold rounded-md">
           Our Story
         </div>
         <h2 className="text-4xl font-bold mb-4 section-title text-[#1c2331] ml-5">
-          About Luxora Limos
+          About Buheri Car Hire
         </h2>
         <div className="w-20 h-1 bg-[#c8a97e] mx-auto mb-8"></div>
         <p className="text-lg text-gray-500 max-w-3xl mx-auto">
           For over 10 years, we've been setting the standard for luxury
-          transportation in New York and beyond.
+          transportation in Nairobi and across Kenya.
         </p>
       </div>
 
@@ -156,9 +136,9 @@ const AboutSection = () => (
           <h3 className="text-2xl font-bold mb-6 text-[#1c2331]">
             Premier Limousine Services Since 2015
           </h3>
-          <p className="text-lg mb-6 leading-relaxed text-gray-700">
-            Welcome to Luxora Limos — the premier limousine service provider
-            across the globe. With a large fleet of luxury limousines, we have
+            <p className="text-lg mb-6 leading-relaxed text-gray-700">
+            Welcome to Buheri Car Hire — the premier limousine service provider
+            across the globe. With a large fleet of luxury vehicles, we have
             been offering top-notch transportation services since 2015, catering
             to all your travel needs.
           </p>
@@ -233,11 +213,10 @@ const AboutSection = () => (
           Our Service Areas
         </h3>
         <p className="text-lg mb-6 text-gray-700">
-          Luxora Limos proudly provides luxury car services in New York and
-          worldwide. From Manhattan, Brooklyn, Queens, Long Island, Suffolk
-          County, Southern Westchester, The Bronx, Staten Island, and North
-          Jersey to Fairfield County (CT), we've got you covered. We also extend
-          our services to all major cities globally.
+          Buheri Car Hire proudly provides luxury car services in Nairobi and
+          across Kenya. From Westlands, Karen, Lang'ata, Kilimani, the CBD,
+          Runda, Gigiri, and Embakasi to Naivasha and Nakuru, we've got you
+          covered. We also extend our services to major towns nationwide.
         </p>
         <p className="text-lg mb-6 font-medium text-[#1c2331]">
           Our premier NYC limousine services include:
@@ -269,16 +248,14 @@ const AboutSection = () => (
           </div>
         </div>
         <p className="text-lg text-center font-medium text-[#1c2331]">
-          Book your premium limo rental in New York with Luxora Limos today.
-          <span className="text-[#c8a97e]">
-            {" "}
-            Rated as one of the best limousine companies in the U.S.
-          </span>
+          Book your premium limo rental in Nairobi with Buheri Car Hire today.
+          <span className="text-[#c8a97e]"> Rated as one of the best
+            limousine companies in Kenya.</span>
         </p>
       </div>
 
       <div className="flex flex-col md:flex-row items-stretch gap-8 mt-8">
-        <div className="luxury-card flex-1 flex flex-col items-center justify-center py-10">
+          <div className="luxury-card flex-1 flex flex-col items-center justify-center py-10">
           <div className="w-16 h-16 bg-[#c8a97e]/10 rounded-full flex items-center justify-center mb-4">
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -322,7 +299,7 @@ const AboutSection = () => (
           <h3 className="text-3xl font-bold mb-2 text-[#1c2331]">6000+</h3>
           <p className="text-lg font-medium mb-1">Satisfied Clients</p>
           <p className="text-gray-500 text-center">
-            Serving clients across the United States and globally
+            Serving clients across Nairobi and Kenya
           </p>
         </div>
 

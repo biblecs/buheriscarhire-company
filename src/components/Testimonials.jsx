@@ -8,43 +8,75 @@ const Testimonials = () => {
     {
       id: 1,
       content:
-        "Luxora Limos exceeded all our expectations for our wedding day. The chauffeur arrived early, was extremely professional, and the limousine was immaculate. It truly made our special day even more memorable.",
-      author: "Michael & Sarah Johnson",
-      role: "Wedding Clients",
+  "Buheri Car Hire's service is top notch! Their luxury vehicles made my business meetings in Nairobi so much more professional. The drivers are always on time and know the best routes around traffic.",
+      author: "Mike Ndooro",
+      role: "Business Executive",
       image: "https://randomuser.me/api/portraits/men/32.jpg",
     },
     {
       id: 2,
       content:
-        "As a business executive who travels frequently, I rely on consistent, high-quality transportation. Luxora Limos delivers every time with their punctual service and professional chauffeurs. Their airport transfer service is unmatched.",
-      author: "Amanda Chen",
-      role: "Corporate Client",
+  "The VIP treatment from Buheri Car Hire was amazing! Perfect for my content creation tours around Nairobi. The cars are absolutely Instagram-worthy! #NairobiVibes",
+      author: "Spicy Neya",
+      role: "Content Creator",
       image: "https://randomuser.me/api/portraits/women/44.jpg",
     },
     {
       id: 3,
       content:
-        "We booked a party bus for my daughter's sweet sixteen celebration. The vehicle was stunning, equipped with all the features the kids loved. The driver was patient and professional. Worth every penny!",
-      author: "Robert Williams",
-      role: "Special Event Client",
-      image: "https://randomuser.me/api/portraits/men/62.jpg",
+  "Celebrated my birthday in style with Buheri's luxury ride! The service was perfect for our girls' night out in Westlands. Nashie Pie approved! 💅✨",
+      author: "Nashie Pie",
+      role: "Lifestyle Enthusiast",
+      image: "https://randomuser.me/api/portraits/women/62.jpg",
     },
     {
       id: 4,
       content:
-        "Our family trip to NYC was enhanced by the exceptional service from Luxora Limos. Having a dedicated chauffeur made touring the city stress-free. I highly recommend their day tour service.",
-      author: "Jessica Martinez",
-      role: "Tourist",
+  "Best transport service for my real estate tours! Francis and I always trust Buheri Car Hire for showing properties to our high-end clients. Professional and reliable!",
+      author: "Maggie wa Ndooro & Francis Mrui",
+      role: "Real Estate Partners",
       image: "https://randomuser.me/api/portraits/women/29.jpg",
+    },
+    {
+      id: 5,
+      content:
+  "When I organize events in Nairobi, Buheri is my go-to for VIP transport. My Winks and I love the luxurious experience every time!",
+      author: "My Winks",
+      role: "Event Host",
+      image: "https://randomuser.me/api/portraits/women/22.jpg",
+    },
+    {
+      id: 6,
+      content:
+  "The comfort level is unmatched! Perfect for our family gatherings. Mso Auntimado was particularly impressed with the chauffeur service.",
+      author: "Victor Munene",
+      role: "Family Events Organizer",
+      image: "https://randomuser.me/api/portraits/men/41.jpg",
+    },
+    {
+      id: 7,
+      content:
+  "As someone who knows every corner of this city, I can vouch that Buheri Car Hire offers the best luxury transport experience in Nairobi!",
+      author: "Nai Nairofi",
+      role: "City Guide & Influencer",
+      image: "https://randomuser.me/api/portraits/men/55.jpg",
+    },
+    {
+      id: 8,
+      content:
+  "Hired their luxury van for our family trip to Naivasha, and Uncle Ted loved it! Mama Lamoh couldn't stop praising how comfortable the ride was. Even little Johari had the best time!",
+      author: "Mama Lamoh",
+      role: "Family Client",
+      image: "https://randomuser.me/api/portraits/women/36.jpg",
     },
   ];
 
-  const changeTestimonial = (index) => {
+  const changeTestimonial = React.useCallback((index) => {
     if (isAnimating) return;
     setIsAnimating(true);
     setActiveIndex(index);
     setTimeout(() => setIsAnimating(false), 600);
-  };
+  }, [isAnimating]);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -54,7 +86,7 @@ const Testimonials = () => {
     }, 8000); // Auto rotate every 8 seconds
 
     return () => clearInterval(interval);
-  }, [activeIndex, testimonials.length, isAnimating]);
+  }, [activeIndex, testimonials.length, changeTestimonial]);
 
   return (
     <div className="bg-[var(--color-secondary)] py-24 px-4 relative">
@@ -74,7 +106,7 @@ const Testimonials = () => {
           <div className="w-20 h-1 bg-[var(--color-primary)] mx-auto mb-8"></div>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto">
             Discover what our clients have to say about their exceptional
-            experiences with Luxora Limos.
+            experiences with Buheri Car Hire.
           </p>
         </div>
 

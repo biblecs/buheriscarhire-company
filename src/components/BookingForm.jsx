@@ -210,7 +210,7 @@ const BookingForm = () => {
 
   const generateBookingReference = () => {
     const timestamp = new Date().getTime().toString().slice(-6);
-    return `LUX-${timestamp}`;
+    return `BUH-${timestamp}`;
   };
 
   const handleSubmit = (e) => {
@@ -227,9 +227,9 @@ const BookingForm = () => {
 
     const adminTemplateParams = {
       booking_ref: bookingReference,
-      to_email: "info@luxoralimos.com",
-      to_name: "Luxor Limos Admin",
-      from_name: "Luxor Limos Booking System",
+      to_email: "whitwaithera@gmail.com",
+      to_name: "Buheri Car Hire Admin",
+      from_name: "Buheri Car Hire Booking System",
       customer_name: formData.name,
       customer_email: formData.email,
       customer_phone: formData.phone,
@@ -756,9 +756,9 @@ const BookingForm = () => {
             </h3>
             <div className="max-w-md mx-auto bg-gray-50 p-6 rounded-lg border border-gray-200 shadow-sm mb-6">
               <p className="text-lg mb-6">
-                Thank you for choosing Luxor Limos! Your booking request has
-                been received and is being processed.
-              </p>
+                  Thank you for choosing Buheri Car Hire! Your booking request has
+                  been received and is being processed.
+                </p>
               <div className="mb-6 text-left">
                 <div className="flex justify-between border-b border-gray-200 py-2">
                   <span className="text-gray-600">Booking Reference:</span>

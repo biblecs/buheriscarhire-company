@@ -1,6 +1,6 @@
-# Luxor Limos
+# Buheri Car Hire
 
-A modern, luxurious limousine service website built with React and Vite.
+A modern car hire website for Buheri Car Hire built with React and Vite.
 
 ## Features
 

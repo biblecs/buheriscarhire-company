@@ -24,8 +24,8 @@ const ClientSection = () => (
         <div className="w-20 h-1 bg-[#c8a97e] mx-auto mb-8"></div>
         <p className="text-lg text-gray-300 max-w-4xl mx-auto leading-relaxed">
           Don't just take our word for it. Read what our satisfied customers
-          have to say about their luxury transportation experience with Luxora
-          Limos.
+          have to say about their luxury transportation experience with Buheri
+          Car Hire.
         </p>
       </div>
 

@@ -46,7 +46,7 @@ const Home = () => {
             </h2>
             <div className="w-20 h-1 bg-[#c8a97e] mx-auto mb-8"></div>
             <p className="text-lg mb-6 text-gray-600 max-w-4xl mx-auto">
-              At Luxora Limos, we are dedicated to delivering a premium range of
+              At Buheri Car Hire, we are dedicated to delivering a premium range of
               transportation services, including airport transfers, general
               pickup and drop-off, and corporate travel solutions. Our luxurious
               fleet, professional chauffeurs, transparent pricing, and seamless
