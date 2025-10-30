@@ -1,78 +1,65 @@
 # Buheri Car Hire
 
-A modern car hire website for Buheri Car Hire built with React and Vite.
+Welcome to Buheri Car Hire - Your Premier Car Rental Service in Nairobi, Kenya.
 
-## Features
+## About Us
 
-- Modern React components
-- Responsive design
-- Interactive booking form with validation
-- EmailJS integration for booking confirmations
-- Luxury fleet display with image zoom
-- Testimonials, FAQs, and more
+At Buheri Car Hire, we specialize in providing luxury vehicle rentals with exceptional service. Our commitment to quality and customer satisfaction makes us the preferred choice for all your transportation needs in Nairobi and beyond.
 
-## Getting Started
+## Services
 
-### Prerequisites
+- Executive Car Rentals
+- Wedding Car Services
+- Corporate Transport Solutions
+- Airport Transfers
+- Special Event Transportation
+- Long-term Rental Options
 
-- Node.js (v18+ recommended)
-- npm or pnpm
+## Our Fleet
 
-### Installation
+We maintain a diverse fleet of well-maintained luxury vehicles suitable for any occasion:
+- Premium Sedans
+- Luxury SUVs
+- Executive Vans
+- Special Event Vehicles
 
-1. Clone the repository
-2. Install dependencies:
+## Technology Stack
 
-   ```
-   npm install
-   ```
+This website is built with modern web technologies:
+- React
+- Vite
+- Tailwind CSS
+- EmailJS for seamless communication
+- React Icons for enhanced UI
 
-   or
+## Development
 
-   ```
-   pnpm install
-   ```
+To run this website locally:
 
-3. Copy `.env.example` to `.env` and update with your EmailJS credentials:
+```bash
+# Install dependencies
+npm install
+# or
+pnpm install
 
-   ```
-   cp .env.example .env
-   ```
-
-4. Start the development server:
-
-   ```
-   npm run dev
-   ```
-
-   or
-
-   ```
-   pnpm dev
-   ```
-
-5. Open [http://localhost:5173](http://localhost:5173) to view it in the browser.
-
-## EmailJS Integration
-
-This project uses EmailJS for sending booking confirmation emails. To configure EmailJS:
-
-1. Sign up at [https://www.emailjs.com/](https://www.emailjs.com/)
-2. Create a new Email Service (Gmail, Outlook, etc.)
-3. Create a new Email Template (see template example below)
-4. Get your Service ID, Template ID, and Public Key
-5. Add these to your `.env` file
-
-## Building for Production
-
-```
-npm run build
+# Start development server
+npm run dev
+# or
+pnpm dev
 ```
 
-or
+## Contact Information
 
-```
-pnpm build
-```
+Get in touch with us:
+- Address: Muchatha, Banana Road, Nairobi, Kenya
+- Phone: +254796101528
+- Hours: Available 24/7 for your convenience
 
-This will create a production-ready build in the `dist` directory.
+## Future Enhancements
+
+We're constantly improving our services with upcoming features:
+- Mobile Application
+- Online Payment Integration
+- Customer Loyalty Program
+- Expanded Vehicle Fleet
+- Real-time Booking Updates
