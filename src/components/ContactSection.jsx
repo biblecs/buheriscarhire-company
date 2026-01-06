@@ -183,7 +183,7 @@ const ContactSection = () => {
                       Our Address
                     </h4>
                     <p className="text-gray-600">
-                      Muchatha, Banana Road, Nairobi, Kenya
+                      Nairobi, Kenya
                     </p>
                   </div>
                 </div>
@@ -211,7 +211,7 @@ const ContactSection = () => {
                     <h4 className="font-bold text-lg mb-2 text-[#1c2331]">
                       Phone
                     </h4>
-                    <p className="text-gray-600">+254796101528</p>
+                    <p className="text-gray-600">+2548723234</p>
                   </div>
                 </div>
 
@@ -238,7 +238,7 @@ const ContactSection = () => {
                     <h4 className="font-bold text-lg mb-2 text-[#1c2331]">
                       Email
                     </h4>
-                    <p className="text-gray-600">whitwaithera@gmail.com</p>
+                    <p className="text-gray-600">tedfre7@gmail.com</p>
                   </div>
                 </div>
 

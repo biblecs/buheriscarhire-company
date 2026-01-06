@@ -47,7 +47,7 @@ const FAQSection = () => {
     {
       question: "What areas do you service?",
       answer:
-        "We proudly provide luxury car services in New York and worldwide. We cover Manhattan, Brooklyn, Queens, Long Island, Suffolk County, Southern Westchester, The Bronx, Staten Island, North Jersey, Fairfield County (CT), and all major cities globally.",
+        "We proudly provide luxury car services in Nairobi and across Kenya. We cover Westlands, Karen, Lang'ata, Kilimani, the CBD, Runda, Gigiri, Embakasi, and extend our services to nearby towns like Naivasha and Nakuru.",
     },
     {
       question: "How far in advance should I book?",
